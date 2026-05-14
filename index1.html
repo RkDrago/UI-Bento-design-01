@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'helvetica neue';
+    }
+
+    html,
+    body {
+        height: 100%;
+        width: 100%;
+    }
+
+    main {
+        height: 100vh;
+        width: 100vw;
+        background-color: #111;
+        display: grid;
+        grid-template-columns: 25% 25% 25% 25%;
+        grid-template-rows: 30% 20% 24% 26%;
+        grid-template-areas:
+            "a b c d"
+            "a e e d"
+            "f e e i"
+            "g g h i"
+        ;
+    }
+
+    .a {
+        background: url("https://scontent.fbbi6-1.fna.fbcdn.net/v/t39.30808-6/466789066_18275784061218392_3053720400131913796_n.jpg?stp=dst-jpg_s590x590_tt6&_nc_cat=102&ccb=1-7&_nc_sid=127cfc&_nc_ohc=jHGqdeA5JlcQ7kNvwGT8ZqT&_nc_oc=AdodmfSdRANkMQpvLucY6SMrud-eT9y2vQwvuqCPmG-dhlYvaA0nlVEjLRBCxYfH6vo&_nc_zt=23&_nc_ht=scontent.fbbi6-1.fna&_nc_gid=fAkD9maedCGPOw_9WsgdRA&_nc_ss=7b289&oh=00_Af77cYsj_mTKQTFaNRIWuo3DGFPar-fpIgdQRT2xPxTUew&oe=6A0A12C1");
+        background-size: 100%;
+        grid-area: a;
+        border: 5px solid #111;
+        border-radius: 30px;
+        overflow: hidden;
+        display: flex;
+        gap: 10px;
+        align-items: end;
+        padding: 20px;
+    }
+
+    .b {
+        background-color: rgb(156, 140, 140);
+        grid-area: b;
+        border: 5px solid #111;
+        border-radius: 30px;
+        background: url("assets/t1-back.png");
+        background-size: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 25px;
+    }
+
+    .c {
+        background-color: rgb(247, 247, 247);
+        grid-area: c;
+        border: 5px solid #111;
+        border-radius: 30px;
+        padding: 25px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .d {
+        background-color: rgb(247, 247, 247);
+        grid-area: d;
+        border: 5px solid #111;
+        border-radius: 30px;
+        padding: 25px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .e {
+        background-color: rgb(241, 241, 226);
+        grid-area: e;
+        border: 5px solid #111;
+        border-radius: 30px;
+        position: relative;
+        box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.5);
+    }
+
+    .f {
+        background-color: rgb(247, 247, 247);
+        grid-area: f;
+        border: 5px solid #111;
+        border-radius: 30px;
+        padding: 20px 40px;
+        flex-direction: column;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .g {
+        background-color: #edae9f;
+        grid-area: g;
+        border: 5px solid #111;
+        border-radius: 30px;
+        display: flex;
+    }
+
+    .h {
+        background-color: rgb(51, 51, 51);
+        grid-area: h;
+        border: 5px solid #111;
+        border-radius: 30px;
+        position: relative;
+        background: url("assets/takko-back.png");
+        background-size: 100%;
+    }
+
+    .i {
+        background-color: #edae9f;
+        grid-area: i;
+        border: 5px solid #111;
+        border-radius: 30px;
+        padding: 15px;
+        overflow: hidden;
+    }
+
+    .g1 {
+        margin: 15px;
+        box-shadow: 0 0 20px black;
+        border-radius: 30px;
+        width: 45%;
+        background-color: rgb(194, 214, 154);
+        overflow: hidden;
+    }
+
+    .g2 {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 65%;
+        margin: 15px;
+        position: relative;
+
+    }
+
+    .g2 img {
+        position: absolute;
+        width: 50px;
+        height: 50px;
+        border: #111;
+        border-radius: 50px;
+        bottom: 15px;
+    }
+</style>
+
+<body>
+    <main>
+        <div class="a">
+            <div style="width: 30%; display: flex; gap: 5px; font-weight: 500; padding: 5px; border-radius: 10px; border: 1px solid rgb(56, 56, 56); background-color: #111111e1; color: white;">
+                <img width="35px" src="assets/lt-img1.png" alt="">
+                <div style="display: flex; flex-direction: column;">
+                    <span style="font: 222x;">35</span>
+                    <span style="font-size: 10px; font-weight: 400;">MIN</span>
+                </div>
+            </div>
+            <div style="width: 30%; display: flex; gap: 5px; font-weight: 500; padding: 5px; border-radius: 10px; border: 1px solid rgb(56, 56, 56); background-color: #111111e1; color: white;">
+                <img width="35px" src="assets/lt-img2.png" alt="">
+                <div style="display: flex; flex-direction: column;">
+                    <span style="font: 222x;">NO</span>
+                    <span style="font-size: 10px; font-weight: 400;">EXCUSES</span>
+                </div>
+            </div>
+            <div style="width: 30%; display: flex; gap: 5px; font-weight: 500; padding: 5px; border-radius: 10px; border: 1px solid rgb(56, 56, 56); background-color: #111111e1; color: white;">
+                <img width="35px" src="assets/lt-img3.png" alt="">
+                <div style="display: flex; flex-direction: column;">
+                    <span style="font: 22px;">7</span>
+                    <span style="font-size: 10px; font-weight: 400;">DAYS</span>
+                </div>
+            </div>
+        </div>
+        <div class="b">
+            <div style="display: flex; justify-content: space-between;">
+                <h3>USE OUR APP FOR <br> COMPILING A QUALITY <br> WORKOUT!</h3>
+                <img height="60px" width="80px" src="/assets/bar.png" alt="">
+            </div>
+            <div style="display: flex; gap: 20px; justify-content: center;">
+                <img width="120px" src="assets/google_play.png" alt="">
+                <img width="120px" src="assets/apple.png" alt="">
+            </div>
+        </div>
+        <div class="c">
+            <div>
+                <p style="font-size: 10px; padding-bottom: 5px;">HEADINGS FONT</p>
+                <h2>SUISSE BP INT'L</h2>
+            </div>
+            <div>
+                <p style="font-size: 10px; padding-bottom: 8px;">BODY</p>
+                <h3 style="font-weight: 400;">SUISSE INT'L</h3>
+            </div>
+            <div style="display: flex; position: relative;">
+                <div
+                    style="position:absolute; left: 0; width: 27%; height: 10px; border-radius: 20px; background-color: #edae9f; border: 1px solid gray;">
+                </div>
+                <div
+                    style="position:absolute; left: 25%; width: 27%; height: 10px; border-radius: 20px; background-color: #fdd102; border: 1px solid gray;">
+                </div>
+                <div
+                    style="position:absolute; left: 50%; width: 27%; height: 10px; border-radius: 20px; background-color: rgb(247, 247, 247); border: 1px solid gray;">
+                </div>
+                <div
+                    style="position:absolute; right: 0; width: 27%; height: 10px; border-radius: 20px; background-color: #111; border: 1px solid gray;">
+                </div>
+            </div>
+
+        </div>
+        <div class="d">
+            <div style="display: flex; font-size: 12px; gap: 5px; align-items: center;">
+                <div style="display: flex; gap: 2px;">
+                    <div style="background-color: #111; width: 9px; height: 14px;"></div>
+                    <div style="background-color: #fdd102; width: 9px; height: 14px;"></div>
+                </div>
+                <p>TIME FOR FITNESS - 23</p>
+            </div>
+            <h1>OWN YOUR STRENGTH, OWN YOU</h1>
+            <div
+                style="box-shadow: 0 0 15px black; padding: 25px; background-color: #edae9f; border-radius: 25px; display: flex; flex-direction: column; gap: 30px; line-height: 15px; ">
+                <div style="display: flex; font-size: 14px; gap: 10px;">
+                    <img width="30px" src="/assets/location.png" alt="">
+                    <p>12834 FITNESS LN <br> BROOKLYN, NY
+                    </p>
+                </div>
+                <p style="font-size: 12px;">FLEXFIT.COM</p>
+            </div>
+        </div>
+        <div class="e">
+            <img style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); filter: drop-shadow(0 0 1px);"
+                width="70%" src="/assets/center.png" alt="">
+        </div>
+        <div class="f">
+            <h3>REDEFINE YOUR <br> LIMITS, ACHIEVE YOUR <br> FITNESS GOALS</h3>
+            <div style="display: flex; gap: 15px; align-items: center;">
+                <img style="filter: drop-shadow(0 0 5px rgb(68, 78, 70));" width="40px" src="/assets/logo.png" alt="">
+                <p style="font-size: 10px;">LUXURY FITNESS <br> EXPERIENCE</p>
+            </div>
+        </div>
+        <div class="g">
+            <div class="g1">
+                <img height="100%" src="/assets/closeup.webp" alt="">
+            </div>
+            <div class="g2">
+                <h3>TRAIN WITH THE <br> BEST PERSONAL <br> TRAINERS</h3>
+                <div style="margin-top: 10px;" class="">
+                    <p style="font-size: 40px; font-weight: 800;">48+</p>
+                    <p style="font-size: 10px;">EXPERT TRAINERS</p>
+                </div>
+                <div class="g2-img1">
+                    <img style="right: 20px;" src="/assets/pr1.png" alt="">
+                </div>
+                <div class="g2-img2">
+                    <img style="right: 60px;" src="/assets/pr2.png" alt="">
+                </div>
+                <div class="g2-img3">
+                    <img style="right: 100px;" src="/assets/pr3.png" alt="">
+                </div>
+                <div class="g2-img4">
+                    <img style="right: 140px;" src="/assets/pr4.png" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="h">
+            <img style="position: absolute; bottom: 0; left: 50%; transform: translatex(-50%); filter: drop-shadow(0 10px 20px rgba(0,0,0,0.5));"
+                width="45%" src="/assets/takko.png" alt="">
+        </div>
+        <div class="i">
+            <div style="height: 2px; width: 100%; background-color: rgba(128, 128, 128, 0.484); margin-bottom: 15px;">
+                <div style="width: 25%; height: 100%; background-color: #111111b7;"></div>
+            </div>
+            <div style="display: flex; align-items: center; justify-content: space-between;">
+                <div style="display: flex; gap: 5px; align-items: center;">
+                    <img width="40px" src="assets/logo.png" alt="">
+                    <p>FlexFit</p>
+                </div>
+                <p>2h</p>
+            </div>
+            <img width="100%" src="/assets/rb.png" alt="">
+        </div>
+        <div
+            style="position: fixed; bottom: 30px; left: 30px; padding: 15px; background-color: #111111a0; border-radius: 10px; font-size: 20px; color: white;">
+            <img style="margin-right: 10px;" width="15px" src="/assets/arrow.png" alt="">
+            VISIT SITE
+        </div>
+        <div style="position: fixed; top: 30px; left: 30px;">
+            <img width="50px" src="assets/page-logo.png" alt="">
+        </div>
+    </main>
+</body>
+
+</html>
